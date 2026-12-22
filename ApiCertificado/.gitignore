@@ -1,0 +1,7 @@
+ApiCertificado\App\.env
+__pycache__/
+errors.log
+errors/_pycache_/
+models/_pycache_/
+routers/_pycache_/
+services/_pycache_/

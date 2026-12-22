@@ -1,0 +1,57 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    // File Layout
+    // "rootDir": "./src",
+    // "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"],
+    // For nodejs:
+    "lib": ["esnext"],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    
+    "allowJs": true,                             /* Permitir compilar archivos JS */
+    "noImplicitAny": true,                       /* Error en expresiones con tipo 'any' implícito */
+    "strictNullChecks": true,                    /* Verificación estricta de nulos */
+    "esModuleInterop": true,                     /* Compatibilidad entre módulos CommonJS y ES */
+
+    /* Configuración Obligatoria para TypeORM */
+    "experimentalDecorators": true,              /* Habilita decoradores experimentales */
+    "emitDecoratorMetadata": true,                /* Emite metadata de tipo para decoradores */
+
+    
+    "forceConsistentCasingInFileNames": true     /* Mayúsculas/minúsculas consistentes en nombres */
+  },
+  "include": ["src/**/*"]
+}
